@@ -37,7 +37,7 @@ android {
 
     defaultConfig {
         applicationId = "io.github.derek20la.hidefradio"
-        minSdk = 26
+        minSdk = 28
         targetSdk = 37
         // versionCode = the BUILD NUMBER: goes up by one with every step that changes the app,
         // and must go up with every upload to Google Play. versionName is what people see.
